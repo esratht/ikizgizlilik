@@ -1,4 +1,4 @@
-# Aynam gizlilik politikası
+# İkizim gizlilik politikası
 
 GitHub Pages için hazır. Depoyu açınca: Settings > Pages > "Deploy from a branch", `main` / root.
 Adres: https://esratht.github.io/ikizgizlilik/ — Bu adresi uygulamadaki
